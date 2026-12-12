@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">Keep building</title>
+<desc id="desc">A terminal-inspired footer with a command prompt and green-blue neon accent.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d16"/><stop offset="1" stop-color="#101d2b"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#3fb950"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8b949e" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="1200" height="220" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="220" rx="18" fill="url(#grid)"/>
+<rect x="0" y="0" width="7" height="220" rx="3" fill="url(#edge)"/>
+<g font-family="JetBrains Mono,Consolas,monospace">
+  <text x="58" y="62" fill="#3fb950" font-size="13" letter-spacing="3">SESSION // ACTIVE</text>
+  <text x="58" y="116" fill="#f0f6fc" font-size="34" font-weight="700">Stay curious. Stay precise.</text>
+  <text x="58" y="153" fill="#8b949e" font-size="17">Keep building things worth understanding.</text>
+  <text x="58" y="190" fill="#58a6ff" font-size="13">$ exit --status=0</text>
+  <rect x="206" y="178" width="8" height="15" rx="1" fill="#3fb950"/>
+  <rect x="790" y="35" width="350" height="150" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="814" cy="58" r="5" fill="#ff7b72"/><circle cx="832" cy="58" r="5" fill="#d29922"/><circle cx="850" cy="58" r="5" fill="#3fb950"/>
+  <text x="876" y="62" fill="#8b949e" font-size="11">archit@workspace</text>
+  <text x="818" y="101" fill="#3fb950" font-size="14">[ systems ready ]</text>
+  <text x="818" y="130" fill="#c9d1d9" font-size="13">learn  /  build  /  debug</text>
+  <text x="818" y="155" fill="#58a6ff" font-size="13">repeat();</text>
+</g>
+</svg>
