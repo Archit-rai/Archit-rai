@@ -4,18 +4,27 @@
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=58A6FF&center=true&vCenter=true&width=760&lines=Applied+Machine+Learning;Computer+Vision+%26+Intelligent+Software;Linux+%7C+Automation+%7C+Secure+Systems;Build.+Test.+Understand.+Iterate." alt="Applied machine learning, computer vision, Linux and secure systems" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=58A6FF&center=true&vCenter=true&width=760&lines=Applied+Machine+Learning;Computer+Vision+%26+Intelligent+Software;Linux+%7C+Automation+%7C+Secure+Systems;Build.+Test.+Understand.+Iterate." alt="Applied machine learning, computer vision, Linux and secure systems" />
 
 <br/><br/>
 
-<a href="mailto:317architrai@gmail.com">
-  <img src="https://img.shields.io/badge/CONTACT-EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF&labelColor=161B22" alt="Email" />
+<a href="mailto:317architrai@gmail.com?subject=Hello%20Archit">
+  <img src="https://img.shields.io/badge/EMAIL-LET'S%20TALK-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF&labelColor=161B22" alt="Email Archit" />
+</a>
+<a href="https://www.instagram.com/31atri/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/INSTAGRAM-%4031atri-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=161B22" alt="Instagram @31atri" />
 </a>
 <a href="https://github.com/Archit-rai">
   <img src="https://img.shields.io/badge/GITHUB-ARCHIT--RAI-0D1117?style=for-the-badge&logo=github&logoColor=3FB950&labelColor=161B22" alt="GitHub profile" />
 </a>
+
+<br/><br/>
+
+<a href="mailto:317architrai@gmail.com">317architrai@gmail.com</a>
+&nbsp; • &nbsp;
+<a href="https://www.instagram.com/31atri/" target="_blank" rel="noopener noreferrer">@31atri</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/Archit-rai">GitHub</a>
 
 <br/><br/>
 
@@ -77,16 +86,18 @@ I like working from first principles: understand the problem, build a practical 
 
 I care more about being able to explain a system and verify its behaviour than listing tools I have only touched once.
 
-## `05 / GITHUB TELEMETRY`
+## `05 / ACTIVITY`
+
+No third-party stats cards or external contribution-graph embeds here. GitHub's native activity and contribution views are the source of truth.
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Archit-rai&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&rank_icon=github" alt="GitHub statistics" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Archit-rai&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used public languages" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Archit-rai&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=3fb950&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<a href="https://github.com/Archit-rai?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF&labelColor=161B22" alt="Explore repositories" />
+</a>
+<a href="https://github.com/Archit-rai?tab=overview">
+  <img src="https://img.shields.io/badge/VIEW-GITHUB%20ACTIVITY-0D1117?style=for-the-badge&logo=githubactions&logoColor=3FB950&labelColor=161B22" alt="View GitHub activity" />
+</a>
 
 </div>
 
@@ -107,14 +118,23 @@ workflow:      Learn -> Build -> Test -> Refine
 
 <div align="center">
 
-<a href="mailto:317architrai@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-START%20A%20CONVERSATION-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF&labelColor=161B22" alt="Email Archit" />
+<a href="mailto:317architrai@gmail.com?subject=Hello%20Archit">
+  <img src="https://img.shields.io/badge/OPEN-A%20MAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF&labelColor=161B22" alt="Send Archit an email" />
+</a>
+<a href="https://www.instagram.com/31atri/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/FIND-ME%20ON%20INSTAGRAM-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=161B22" alt="Find Archit on Instagram" />
 </a>
 
 <br/><br/>
 
+**Email:** <a href="mailto:317architrai@gmail.com">317architrai@gmail.com</a>
+
+**Instagram:** <a href="https://www.instagram.com/31atri/" target="_blank" rel="noopener noreferrer">@31atri</a>
+
+<br/>
+
 `[ curious mind ]  >  [ working systems ]  >  [ continuous iteration ]`
 
-**Stay curious. Stay precise. Keep shipping.**
+<img src="./assets/profile-footer.svg" width="100%" alt="Stay curious. Stay precise. Keep building things worth understanding." />
 
 </div>
