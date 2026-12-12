@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<a href="mailto:317architrai@gmail.com?subject=Hello%20Archit">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=317architrai@gmail.com&su=Hello%20Archit">
   <img src="https://img.shields.io/badge/EMAIL-LET'S%20TALK-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF&labelColor=161B22" alt="Email Archit" />
 </a>
 <a href="https://www.instagram.com/31atri/" target="_blank" rel="noopener noreferrer">
@@ -118,7 +118,7 @@ workflow:      Learn -> Build -> Test -> Refine
 
 <div align="center">
 
-<a href="mailto:317architrai@gmail.com?subject=Hello%20Archit">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=317architrai@gmail.com&su=Hello%20Archit">
   <img src="https://img.shields.io/badge/OPEN-A%20MAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF&labelColor=161B22" alt="Send Archit an email" />
 </a>
 <a href="https://www.instagram.com/31atri/" target="_blank" rel="noopener noreferrer">
